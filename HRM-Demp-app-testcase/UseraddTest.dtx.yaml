@@ -1,0 +1,219 @@
+note: Generated from recorded traffic using edge 150.0.4078.48
+configuration:
+  profile: edge
+  vars:
+    APP_HRM_Demp_app_testcase_URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+    Username: Admin
+    Password: admin123
+    Employee_Name: testuser11
+    Employee_Name_2: ''
+    Employee_Name_3: Charles  Carter
+    Username_4: kumar123
+    Password_5: test@123
+    Confirm_Password: test@123
+steps:
+  - open:
+      note: Open HRM-Demp-app-testcase
+      url: '${APP_HRM_Demp_app_testcase_URL}'
+  - with:
+      note: OrangeHRM
+      steps:
+        - click:
+            shot: OrangeHRM_3c5cxp.dti.jpeg#71
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - placeholder:
+                      - val: Username
+        - type:
+            shot: OrangeHRM_tfzlzl.dti.jpeg#131
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - placeholder:
+                      - val: Username
+            value: '${Username}'
+        - type:
+            shot: OrangeHRM_r6aqwc.dti.jpeg#318
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - placeholder:
+                      - val: Password
+            value: '${Password}'
+        - click:
+            shot: OrangeHRM_ibrl4r.dti.jpeg#442
+            object: html.button
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Login
+  - with:
+      note: OrangeHRM
+      steps:
+        - click:
+            shot: OrangeHRM_w26vc2.dti.jpeg#235
+            object: html.span
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Admin
+  - with:
+      note: OrangeHRM
+      steps:
+        - click:
+            shot: OrangeHRM_5cplze.dti.jpeg#456
+            object: html.button
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Add
+  - with:
+      note: OrangeHRM
+      steps:
+        - click:
+            shot: OrangeHRM_vwccmt.dti.jpeg#402
+            object: html.div
+            identifiers:
+              - properties:
+                  - content:
+                      - val: -- Select --
+                locators:
+                  - inside:
+                      object: html.body
+                      properties:
+                        - title:
+                            - val: OrangeHRM
+        - click:
+            shot: OrangeHRM_tglqz6.dti.jpeg#667
+            object: html.div
+            identifiers:
+              - properties:
+                  - content:
+                      - val: |-
+                          Status
+                          -- Select --
+        - click:
+            shot: OrangeHRM_2biemd.dti.jpeg#886
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Employee Name
+        - type:
+            shot: OrangeHRM_ktzvfk.dti.jpeg#1120
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Employee Name
+            value: '${Employee_Name}'
+        - click:
+            shot: OrangeHRM_stiyhb.dti.jpeg#1603
+            object: html.div
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Status
+        - click:
+            shot: OrangeHRM_b5bxzb.dti.jpeg#1863
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Password
+        - click:
+            shot: OrangeHRM_hiz6mv.dti.jpeg#2090
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Username
+        - click:
+            shot: OrangeHRM_heuxss.dti.jpeg#2306
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Employee Name
+        - type:
+            shot: OrangeHRM_zhm65c.dti.jpeg#2541
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Employee Name
+            value: '${Employee_Name_2}'
+        - click:
+            shot: OrangeHRM_lgq6o6.dti.jpeg#3011
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Employee Name
+        - type:
+            shot: OrangeHRM_g72b6d.dti.jpeg#3246
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Employee Name
+            value: '${Employee_Name_3}'
+        - click:
+            shot: OrangeHRM_a3ow36.dti.jpeg#3732
+            object: html.div
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Username
+                locators:
+                  - above:
+                      object: html.inputtext
+                      properties:
+                        - label:
+                            - val: Username
+        - click:
+            shot: OrangeHRM_ckfmoy.dti.jpeg#3967
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Username
+        - type:
+            shot: OrangeHRM_rmoror.dti.jpeg#4201
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Username
+            value: '${Username_4}'
+        - click:
+            shot: OrangeHRM_fhy6s3.dti.jpeg#4677
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Password
+        - type:
+            shot: OrangeHRM_bcetfm.dti.jpeg#4911
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Password
+            value: '${Password_5}'
+        - type:
+            shot: OrangeHRM_a2bycb.dti.jpeg#5625
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Confirm Password
+            value: '${Confirm_Password}'
+        - click:
+            shot: OrangeHRM_5ea4um.dti.jpeg#6103
+            object: html.button
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Save
