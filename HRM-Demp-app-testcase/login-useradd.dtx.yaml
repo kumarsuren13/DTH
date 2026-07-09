@@ -29,7 +29,7 @@ steps:
               - properties:
                   - placeholder:
                       - val: Username
-            value: '${Username}'
+            value: Admin
         - type:
             shot: OrangeHRM_5qyk3v.dti.jpeg#258
             object: html.inputpassword
@@ -37,7 +37,7 @@ steps:
               - properties:
                   - placeholder:
                       - val: Password
-            value: '${Password}'
+            value: admin123
         - press:
             shot: OrangeHRM_64kqgp.dti.jpeg#378
             key: enter
@@ -68,7 +68,7 @@ steps:
               - properties:
                   - label:
                       - val: Username
-            value: '${Username_2}'
+            value: Veena
         - click:
             shot: OrangeHRM_xddk7i.dti.jpeg#4687
             object: html.div
@@ -275,7 +275,7 @@ steps:
               - properties:
                   - label:
                       - val: Employee Name
-            value: '${Employee_Name}'
+            value: Ravi M B
         - click:
             shot: OrangeHRM_7ux4qv.dti.jpeg#1604
             object: html.label
@@ -317,7 +317,7 @@ steps:
               - properties:
                   - label:
                       - val: Username
-            value: '${Username_4}'
+            value: Veena-rao
         - click:
             shot: OrangeHRM_zt3yeq.dti.jpeg#3024
             object: html.inputpassword
@@ -332,7 +332,7 @@ steps:
               - properties:
                   - label:
                       - val: Password
-            value: '${Password_5}'
+            value: password
         - type:
             shot: OrangeHRM_zdpulf.dti.jpeg#3972
             object: html.inputpassword
@@ -340,7 +340,7 @@ steps:
               - properties:
                   - label:
                       - val: Confirm Password
-            value: '${Confirm_Password}'
+            value: password
         - click:
             shot: OrangeHRM_ffuidc.dti.jpeg#4452
             object: html.button
@@ -355,7 +355,7 @@ steps:
               - properties:
                   - label:
                       - val: Password
-            value: '${Password_6}'
+            value: password
         - click:
             shot: OrangeHRM_7gqe36.dti.jpeg#5151
             object: html.inputpassword
@@ -370,7 +370,7 @@ steps:
               - properties:
                   - label:
                       - val: Confirm Password
-            value: '${Confirm_Password_7}'
+            value: password
         - type:
             shot: OrangeHRM_r2ves3.dti.jpeg#5616
             object: html.inputpassword

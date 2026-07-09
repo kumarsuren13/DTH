@@ -1,0 +1,185 @@
+note: Generated from recorded traffic using edge 150.0.4078.48
+configuration:
+  profile: edge
+  vars:
+    APP_VeeApp_URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+    Username: Admin
+    Password: admin123
+    Employee_Name: Ravi M B
+    Username_2: kumar
+    Password_3: password
+    Password_4: password1
+    Confirm_Password: password1
+steps:
+  - open:
+      note: Open VeeApp
+      url: '${APP_VeeApp_URL}'
+  - with:
+      note: OrangeHRM
+      steps:
+        - click:
+            shot: OrangeHRM_3oqvnp.dti.jpeg#71
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - placeholder:
+                      - val: Username
+        - type:
+            shot: OrangeHRM_2rpwlg.dti.jpeg#131
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - placeholder:
+                      - val: Username
+            value: Admin
+        - type:
+            shot: OrangeHRM_zv2n52.dti.jpeg#318
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - placeholder:
+                      - val: Password
+            value: admin123
+        - click:
+            shot: OrangeHRM_dn525p.dti.jpeg#442
+            object: html.button
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Login
+  - with:
+      note: OrangeHRM
+      steps:
+        - click:
+            shot: OrangeHRM_ywrr2y.dti.jpeg#236
+            object: html.a
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Admin
+  - with:
+      note: OrangeHRM
+      steps:
+        - click:
+            shot: OrangeHRM_v2tly5.dti.jpeg#456
+            object: html.button
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Add
+  - with:
+      note: OrangeHRM
+      steps:
+        - click:
+            shot: OrangeHRM_32s5xt.dti.jpeg#174
+            object: html.div
+            identifiers:
+              - properties:
+                  - content:
+                      - val: -- Select --
+                locators:
+                  - inside:
+                      object: html.body
+                      properties:
+                        - title:
+                            - val: OrangeHRM
+        - click:
+            shot: OrangeHRM_ywoy6z.dti.jpeg#432
+            object: html.div
+            identifiers:
+              - properties:
+                  - content:
+                      - val: -- Select --
+                locators:
+                  - inside:
+                      object: html.body
+                      properties:
+                        - title:
+                            - val: OrangeHRM
+        - click:
+            shot: OrangeHRM_l4pglw.dti.jpeg#658
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Employee Name
+        - type:
+            shot: OrangeHRM_cy25pa.dti.jpeg#892
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Employee Name
+            value: Ravi M B
+        - click:
+            shot: OrangeHRM_4rve7i.dti.jpeg#1376
+            object: html.label
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Username
+        - click:
+            shot: OrangeHRM_fzqtut.dti.jpeg#1605
+            object: html.div
+            identifiers:
+              - properties:
+                  - content:
+                      - val: -- Select --
+                locators:
+                  - below:
+                      object: html.div
+                      properties:
+                        - content:
+                            - val: Status
+        - click:
+            shot: OrangeHRM_ler4zo.dti.jpeg#1860
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Password
+        - click:
+            shot: OrangeHRM_3riix3.dti.jpeg#2086
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Username
+        - type:
+            shot: OrangeHRM_n3pnpb.dti.jpeg#2320
+            object: html.inputtext
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Username
+            value: VeenaRaghavi
+        - click:
+            shot: OrangeHRM_6j34sc.dti.jpeg#2796
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Password
+        - type:
+            shot: OrangeHRM_yhfogn.dti.jpeg#3030
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Password
+            value: Password1
+        - type:
+            shot: OrangeHRM_mzjrwc.dti.jpeg#4448
+            object: html.inputpassword
+            identifiers:
+              - properties:
+                  - label:
+                      - val: Confirm Password
+            value: Password1
+        - click:
+            shot: OrangeHRM_rt4aad.dti.jpeg#4926
+            object: html.button
+            identifiers:
+              - properties:
+                  - content:
+                      - val: Save
